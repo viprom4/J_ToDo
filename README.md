@@ -61,9 +61,9 @@ docker compose up -d db
 
 Then create application-local.properties in src/main/resources/ and add:
 
-spring.datasource.url=jdbc:postgresql://localhost:5433/postgres
-spring.datasource.username=postgres
-spring.datasource.password=your_secure_password
+- spring.datasource.url=jdbc:postgresql://localhost:5433/postgres
+- spring.datasource.username=postgres
+- spring.datasource.password=your_secure_password
 
 Run the app: ./gradlew bootRun
 
